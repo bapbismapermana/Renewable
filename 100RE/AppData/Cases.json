@@ -1,0 +1,3188 @@
+[
+  {
+    "CaseId": 186,
+    "CreatedOn": "2026-06-01 10:57",
+    "Description": "",
+    "EditedOn": "2026-06-01 10:57",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial151",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 187,
+    "CreatedOn": "2026-05-26 22:21",
+    "Description": "",
+    "EditedOn": "2026-05-26 22:21",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial303",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 188,
+    "CreatedOn": "2026-05-26 23:21",
+    "Description": "",
+    "EditedOn": "2026-05-26 23:21",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial304",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 189,
+    "CreatedOn": "2026-05-27 10:55",
+    "Description": "",
+    "EditedOn": "2026-05-27 10:55",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial305",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 190,
+    "CreatedOn": "2026-05-27 12:12",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:12",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial306",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 191,
+    "CreatedOn": "2026-06-01 13:53",
+    "Description": "",
+    "EditedOn": "2026-06-01 13:53",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial313",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 192,
+    "CreatedOn": "2026-06-01 13:58",
+    "Description": "",
+    "EditedOn": "2026-06-01 13:58",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial314",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 193,
+    "CreatedOn": "2026-06-01 14:04",
+    "Description": "",
+    "EditedOn": "2026-06-01 14:05",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial315",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 194,
+    "CreatedOn": "2026-06-01 14:11",
+    "Description": "",
+    "EditedOn": "2026-06-01 14:12",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial316",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 195,
+    "CreatedOn": "2026-06-01 14:20",
+    "Description": "",
+    "EditedOn": "2026-06-01 14:21",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial318",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 196,
+    "CreatedOn": "2026-06-01 14:27",
+    "Description": "",
+    "EditedOn": "2026-06-01 14:27",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial319",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 197,
+    "CreatedOn": "2026-06-01 13:47",
+    "Description": "",
+    "EditedOn": "2026-06-01 13:48",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial333",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 198,
+    "CreatedOn": "2026-05-27 12:14",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:14",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial401",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 199,
+    "CreatedOn": "2026-05-27 12:16",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:16",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial402",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 200,
+    "CreatedOn": "2026-05-27 12:31",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:31",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial403",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 201,
+    "CreatedOn": "2026-05-27 12:46",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:46",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial404",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 202,
+    "CreatedOn": "2026-05-27 12:50",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:50",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial405",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 203,
+    "CreatedOn": "2026-05-27 12:51",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:52",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial406",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 204,
+    "CreatedOn": "2026-05-27 12:54",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:55",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial407",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 205,
+    "CreatedOn": "2026-05-27 12:56",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:56",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial408",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 206,
+    "CreatedOn": "2026-05-27 12:59",
+    "Description": "",
+    "EditedOn": "2026-05-27 12:59",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial409",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 207,
+    "CreatedOn": "2026-06-01 14:34",
+    "Description": "",
+    "EditedOn": "2026-06-01 14:34",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial429",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 208,
+    "CreatedOn": "2026-06-01 15:13",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:14",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial430",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 209,
+    "CreatedOn": "2026-06-01 15:17",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:17",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial431",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 210,
+    "CreatedOn": "2026-06-01 15:20",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:20",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial432",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 211,
+    "CreatedOn": "2026-06-01 15:34",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:35",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial433",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 212,
+    "CreatedOn": "2026-06-01 15:45",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:46",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial444",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 213,
+    "CreatedOn": "2026-06-01 15:51",
+    "Description": "",
+    "EditedOn": "2026-06-01 15:52",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial445",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 214,
+    "CreatedOn": "2026-06-01 16:01",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:02",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial450",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 215,
+    "CreatedOn": "2026-06-01 16:05",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:05",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial451",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 216,
+    "CreatedOn": "2026-06-01 16:13",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:13",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial452",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 217,
+    "CreatedOn": "2026-06-01 16:21",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:21",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial453",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 218,
+    "CreatedOn": "2026-06-01 16:28",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:28",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial454",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 219,
+    "CreatedOn": "2026-06-01 16:32",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:32",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial455",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 220,
+    "CreatedOn": "2026-06-01 16:39",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:39",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial456",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 221,
+    "CreatedOn": "2026-06-01 16:45",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:46",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial457",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 222,
+    "CreatedOn": "2026-06-01 16:53",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:53",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial458",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 223,
+    "CreatedOn": "2026-06-01 16:59",
+    "Description": "",
+    "EditedOn": "2026-06-01 16:59",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial459",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 224,
+    "CreatedOn": "2026-06-01 17:07",
+    "Description": "",
+    "EditedOn": "2026-06-01 17:07",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial460",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 225,
+    "CreatedOn": "2026-05-27 13:12",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:12",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial501",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 226,
+    "CreatedOn": "2026-05-27 13:25",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:25",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial502",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 227,
+    "CreatedOn": "2026-05-27 13:29",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:29",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial503",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 228,
+    "CreatedOn": "2026-05-27 13:32",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:33",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial504",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 229,
+    "CreatedOn": "2026-05-27 13:35",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:35",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial505",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 230,
+    "CreatedOn": "2026-05-27 13:41",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:41",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial506",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 231,
+    "CreatedOn": "2026-05-27 13:45",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:45",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial507",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 232,
+    "CreatedOn": "2026-05-27 13:54",
+    "Description": "",
+    "EditedOn": "2026-05-27 13:54",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial508",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 233,
+    "CreatedOn": "2026-05-27 17:24",
+    "Description": "",
+    "EditedOn": "2026-05-27 17:24",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial509",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 234,
+    "CreatedOn": "2026-05-27 17:28",
+    "Description": "",
+    "EditedOn": "2026-05-27 17:28",
+    "EndingYear": "2044",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial510",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 235,
+    "CreatedOn": "2026-06-01 13:19",
+    "Description": "",
+    "EditedOn": "2026-06-01 13:19",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial555",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 236,
+    "CreatedOn": "2026-06-01 18:25",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:25",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial881",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 237,
+    "CreatedOn": "2026-06-01 18:34",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:34",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial882",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 238,
+    "CreatedOn": "2026-06-01 18:40",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:40",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial883",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 239,
+    "CreatedOn": "2026-06-01 18:44",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:44",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial884",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 240,
+    "CreatedOn": "2026-06-01 18:49",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:49",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial885",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 241,
+    "CreatedOn": "2026-06-01 18:55",
+    "Description": "",
+    "EditedOn": "2026-06-01 18:55",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial886",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 242,
+    "CreatedOn": "2026-06-01 19:00",
+    "Description": "",
+    "EditedOn": "2026-06-01 19:00",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial887",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 243,
+    "CreatedOn": "2026-06-01 19:08",
+    "Description": "",
+    "EditedOn": "2026-06-01 19:09",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "Trial888",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  },
+  {
+    "CaseId": 244,
+    "CreatedOn": "2026-06-01 19:20",
+    "Description": "",
+    "EditedOn": "2026-06-01 19:20",
+    "EndingYear": "2045",
+    "FixResultFileName": "False",
+    "FixResultInfo": {
+      "WorkTimesFolderPath": null,
+      "GdxElasticDermands": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false
+      },
+      "GdxIre": {
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "GdxUseSolution": {
+        "FixYearsUpto": "",
+        "GdxSelectedFile": {
+          "FileName": "",
+          "FilePath": "",
+          "IsSelected": false
+        },
+        "IsApplied": false,
+        "RadioSelection": 1
+      },
+      "IsApplyFixResult": false
+    },
+    "GAMSSourceFolder": "GAMS_SrcTIMES.v4.9.4",
+    "Name": "trial889",
+    "ParametricGroup": null,
+    "ParametricGroupId": null,
+    "PeriodsDefinition": "pdef-1",
+    "PropertiesGroup": "DefaultProperties",
+    "PropertiesGroupId": 25,
+    "RegionGroup": "AllRegion",
+    "RegionGroupId": 24,
+    "ScenarioGroup": "AllScenario",
+    "ScenarioGroupId": 23,
+    "Solver": "cplex",
+    "SolverOptionFile": "BA121-7",
+    "UserName": "pln",
+    "ModelFramework": "Times"
+  }
+]
